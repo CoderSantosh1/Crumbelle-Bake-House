@@ -1,0 +1,51 @@
+{
+  "key": "CrumbelleMenu1",
+  "sectionType": "Menu",
+  "folder": "menu",
+  "name": "CrumbelleMenu1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "panels"
+  ],
+  "defaultContent": {
+    "sectionId": "menu",
+    "eyebrow": "BAKERY CATEGORIES",
+    "title": "OUR MENU",
+    "panels": [
+      {
+        "id": "breads",
+        "title": "Breads",
+        "image": "assets/images/menu-breads.webp",
+        "hoverImage": "assets/images/menu-breads-hover.webp",
+        "alt": "Rows of artisan breads",
+        "hoverAlt": "Loaves cooling on a bakery rack"
+      },
+      {
+        "id": "cakes",
+        "title": "Cakes",
+        "image": "assets/images/menu-cakes.webp",
+        "hoverImage": "assets/images/menu-cakes-hover.webp",
+        "alt": "White cake with chocolate drip",
+        "hoverAlt": "Chocolate frosted cake on a glass stand"
+      },
+      {
+        "id": "pastries",
+        "title": "Pastries",
+        "image": "assets/images/menu-pastries.webp",
+        "hoverImage": "assets/images/menu-pastries-hover.webp",
+        "alt": "Trays of swirled pastries",
+        "hoverAlt": "Berry topped danish pastries"
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies",
+        "image": "assets/images/menu-cookies.webp",
+        "hoverImage": "assets/images/menu-cookies-hover.webp",
+        "alt": "Chocolate cookies on a wire rack",
+        "hoverAlt": "Freshly baked chocolate chip cookies"
+      }
+    ]
+  }
+}

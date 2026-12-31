@@ -1,0 +1,75 @@
+{
+  "key": "CrumbelleHeader1",
+  "sectionType": "Header",
+  "folder": "header",
+  "name": "CrumbelleHeader1",
+  "editorFields": [
+    "logoImage",
+    "logoAlt",
+    "homeHref",
+    "contactCta",
+    "navLinks"
+  ],
+  "defaultContent": {
+    "logo": "assets/images/crumbelle-logo.svg",
+    "logoAlt": "Crumbelle Bake House",
+    "homeHref": "#home",
+    "homeAriaLabel": "Crumbelle Bake House Home",
+    "leftNavAriaLabel": "Primary Left Navigation",
+    "rightNavAriaLabel": "Primary Right Navigation",
+    "mobileNavAriaLabel": "Mobile Navigation Drawer",
+    "openMenuAriaLabel": "Open navigation menu",
+    "closeMenuAriaLabel": "Close navigation menu",
+    "contactCta": {
+      "label": "Contact Us",
+      "href": "#contact"
+    },
+    "navLinks": [
+      {
+        "id": "home",
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "id": "about",
+        "label": "About Us",
+        "href": "#about"
+      },
+      {
+        "id": "fresh-bakes",
+        "label": "Fresh Bakes",
+        "href": "#fresh-bakes"
+      },
+      {
+        "id": "specialties",
+        "label": "Specialties",
+        "href": "#specialties"
+      },
+      {
+        "id": "collections",
+        "label": "Collections",
+        "href": "#collections"
+      },
+      {
+        "id": "celebration",
+        "label": "Celebration",
+        "href": "#celebration"
+      },
+      {
+        "id": "menu",
+        "label": "Our Menu",
+        "href": "#menu"
+      },
+      {
+        "id": "contact",
+        "label": "Contact Us",
+        "href": "#contact"
+      }
+    ],
+    "logoImage": "assets/images/crumbelle-logo.svg",
+    "image": "assets/images/crumbelle-logo.svg",
+    "scrollToTop": {
+      "ariaLabel": "Scroll back to top"
+    }
+  }
+}

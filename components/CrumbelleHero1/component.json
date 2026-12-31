@@ -1,0 +1,20 @@
+{
+  "key": "CrumbelleHero1",
+  "sectionType": "Hero",
+  "folder": "hero",
+  "name": "CrumbelleHero1",
+  "editorFields": [
+    "sectionId",
+    "ariaLabel",
+    "video",
+    "videoType",
+    "poster"
+  ],
+  "defaultContent": {
+    "sectionId": "home",
+    "ariaLabel": "Crumbelle Bake House Showcase",
+    "video": "assets/videos/hero-bakery.mp4",
+    "videoType": "video/mp4",
+    "poster": "assets/images/bakery-loaf.webp"
+  }
+}

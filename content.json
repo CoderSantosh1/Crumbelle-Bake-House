@@ -1,0 +1,425 @@
+{
+  "sections": {
+    "Header": {
+      "CrumbelleHeader1": {
+        "logo": "assets/images/crumbelle-logo.svg",
+        "logoAlt": "Crumbelle Bake House",
+        "homeHref": "#home",
+        "homeAriaLabel": "Crumbelle Bake House Home",
+        "leftNavAriaLabel": "Primary Left Navigation",
+        "rightNavAriaLabel": "Primary Right Navigation",
+        "mobileNavAriaLabel": "Mobile Navigation Drawer",
+        "openMenuAriaLabel": "Open navigation menu",
+        "closeMenuAriaLabel": "Close navigation menu",
+        "contactCta": {
+          "label": "Contact Us",
+          "href": "#contact"
+        },
+        "navLinks": [
+          {
+            "id": "home",
+            "label": "Home",
+            "href": "#home"
+          },
+          {
+            "id": "about",
+            "label": "About Us",
+            "href": "#about"
+          },
+          {
+            "id": "fresh-bakes",
+            "label": "Fresh Bakes",
+            "href": "#fresh-bakes"
+          },
+          {
+            "id": "specialties",
+            "label": "Specialties",
+            "href": "#specialties"
+          },
+          {
+            "id": "collections",
+            "label": "Collections",
+            "href": "#collections"
+          },
+          {
+            "id": "celebration",
+            "label": "Celebration",
+            "href": "#celebration"
+          },
+          {
+            "id": "menu",
+            "label": "Our Menu",
+            "href": "#menu"
+          },
+          {
+            "id": "contact",
+            "label": "Contact Us",
+            "href": "#contact"
+          }
+        ],
+        "logoImage": "assets/images/crumbelle-logo.svg",
+        "image": "assets/images/crumbelle-logo.svg",
+        "scrollToTop": {
+          "ariaLabel": "Scroll back to top"
+        }
+      }
+    },
+    "Hero": {
+      "CrumbelleHero1": {
+        "sectionId": "home",
+        "ariaLabel": "Crumbelle Bake House Showcase",
+        "video": "assets/videos/hero-bakery.mp4",
+        "videoType": "video/mp4",
+        "poster": "assets/images/bakery-loaf.webp"
+      }
+    },
+    "About": {
+      "CrumbelleAbout1": {
+        "sectionId": "about",
+        "eyebrow": "ABOUT US",
+        "titleLine1": "BAKED WITH",
+        "titleLine2": "PASSION",
+        "tagline": "Slow-fermented breads and buttery pastries since 1998.",
+        "description": "Every Crumbelle bake is mixed, proofed and shaped by hand in our own kitchen, pairing time-honoured recipes with fine flour, real butter and patient fermentation for flavour you can taste in every bite.",
+        "stats": [
+          {
+            "id": "baking-years",
+            "target": 25,
+            "suffix": "+",
+            "line1": "Years of",
+            "line2": "Baking"
+          },
+          {
+            "id": "fresh-daily",
+            "target": 100,
+            "suffix": "%",
+            "line1": "Baked",
+            "line2": "Fresh"
+          },
+          {
+            "id": "recipes",
+            "target": 150,
+            "suffix": "+",
+            "line1": "House",
+            "line2": "Recipes"
+          }
+        ],
+        "cta": {
+          "label": "CONTACT US",
+          "href": "#contact"
+        },
+        "images": {
+          "knead": {
+            "key": "assets/images/bakery-knead.webp",
+            "alt": "Baker kneading fresh dough on a floured table"
+          },
+          "decorate": {
+            "key": "assets/images/bakery-decorate.webp",
+            "alt": "Pastry chef piping cream by hand"
+          },
+          "loaf": {
+            "key": "assets/images/bakery-loaf.webp",
+            "alt": "Golden crusted sourdough loaf fresh from the oven"
+          }
+        }
+      }
+    },
+    "FreshBakes": {
+      "CrumbelleFreshBakes1": {
+        "sectionId": "fresh-bakes",
+        "eyebrow": "STRAIGHT FROM THE OVEN",
+        "title": "FRESH BAKES",
+        "autoPlayMs": 2800,
+        "controls": {
+          "prevAriaLabel": "Previous bake",
+          "nextAriaLabel": "Next bake"
+        },
+        "hoverAltSuffix": "close up",
+        "items": [
+          {
+            "id": "country-sourdough",
+            "name": "Country Sourdough",
+            "subtitle": "48-Hour Slow Fermented Loaf",
+            "tag": "Artisan Bread",
+            "image": "assets/images/sourdough.webp",
+            "hoverImage": "assets/images/sourdough-hover.webp"
+          },
+          {
+            "id": "butter-croissant",
+            "name": "Butter Croissant",
+            "subtitle": "Flaky Layers Folded With Pure Butter",
+            "tag": "Viennoiserie",
+            "image": "assets/images/croissant.webp",
+            "hoverImage": "assets/images/croissant-hover.webp"
+          },
+          {
+            "id": "cinnamon-roll",
+            "name": "Cinnamon Swirl Roll",
+            "subtitle": "Soft Dough With Vanilla Glaze",
+            "tag": "Sweet Buns",
+            "image": "assets/images/cinnamon-roll.webp",
+            "hoverImage": "assets/images/cinnamon-roll-hover.webp"
+          },
+          {
+            "id": "chocolate-truffle-cake",
+            "name": "Chocolate Truffle Cake",
+            "subtitle": "Dark Cocoa Sponge & Silky Ganache",
+            "tag": "Cakes",
+            "image": "assets/images/chocolate-cake.webp",
+            "hoverImage": "assets/images/chocolate-cake-hover.webp"
+          },
+          {
+            "id": "red-velvet-cupcake",
+            "name": "Red Velvet Cupcake",
+            "subtitle": "Cream Cheese Frosted Favourite",
+            "tag": "Cupcakes",
+            "image": "assets/images/cupcake.webp",
+            "hoverImage": "assets/images/cupcake-hover.webp"
+          },
+          {
+            "id": "berry-cream-tart",
+            "name": "Berry Cream Tart",
+            "subtitle": "Crisp Shell, Custard & Fresh Berries",
+            "tag": "Tarts",
+            "image": "assets/images/berry-tart.webp",
+            "hoverImage": "assets/images/berry-tart-hover.webp"
+          },
+          {
+            "id": "choco-chip-cookie",
+            "name": "Choco Chip Cookie",
+            "subtitle": "Crisp Edges With A Chewy Centre",
+            "tag": "Cookies",
+            "image": "assets/images/cookie.webp",
+            "hoverImage": "assets/images/cookie-hover.webp"
+          }
+        ]
+      }
+    },
+    "Specialties": {
+      "CrumbelleSpecialties1": {
+        "sectionId": "specialties",
+        "cards": [
+          {
+            "id": "bread",
+            "eyebrow": "01 / HERITAGE",
+            "title": "SOURDOUGH",
+            "image": "assets/images/special-sourdough.webp",
+            "alt": "Sliced sourdough loaf showing an open crumb",
+            "ctaLabel": "Contact Us",
+            "ctaHref": "#contact"
+          },
+          {
+            "id": "chocolate",
+            "eyebrow": "02 / INDULGENCE",
+            "title": "CHOCOLATE",
+            "image": "assets/images/special-chocolate.webp",
+            "alt": "Chocolate glaze poured over a rich cake",
+            "ctaLabel": "Contact Us",
+            "ctaHref": "#contact"
+          }
+        ]
+      }
+    },
+    "Collections": {
+      "CrumbelleCollections1": {
+        "sectionId": "collections",
+        "eyebrow": "SIGNATURE SELECTIONS",
+        "title": "COLLECTIONS",
+        "items": [
+          {
+            "id": "hearth-breads",
+            "title": "HEARTH BREADS",
+            "image": "assets/images/collection-breads.webp",
+            "alt": "Shelves of freshly baked hearth breads"
+          },
+          {
+            "id": "viennoiserie",
+            "title": "VIENNOISERIE",
+            "image": "assets/images/collection-viennoiserie.webp",
+            "alt": "Pile of golden butter croissants"
+          },
+          {
+            "id": "sweet-boxes",
+            "title": "SWEET BOXES",
+            "image": "assets/images/collection-sweets.webp",
+            "alt": "Assorted pastel French macarons"
+          }
+        ]
+      }
+    },
+    "Celebration": {
+      "CrumbelleCelebration1": {
+        "sectionId": "celebration",
+        "title": "CELEBRATION",
+        "tagline": "Custom Cakes For Every Occasion",
+        "zoomScale": 2.4,
+        "image": "assets/images/celebration-cake.webp",
+        "imageAlt": "Three tier celebration cake decorated with fresh flowers",
+        "cta": {
+          "label": "ORDER A CAKE",
+          "href": "#contact"
+        }
+      }
+    },
+    "Menu": {
+      "CrumbelleMenu1": {
+        "sectionId": "menu",
+        "eyebrow": "BAKERY CATEGORIES",
+        "title": "OUR MENU",
+        "panels": [
+          {
+            "id": "breads",
+            "title": "Breads",
+            "image": "assets/images/menu-breads.webp",
+            "hoverImage": "assets/images/menu-breads-hover.webp",
+            "alt": "Rows of artisan breads",
+            "hoverAlt": "Loaves cooling on a bakery rack"
+          },
+          {
+            "id": "cakes",
+            "title": "Cakes",
+            "image": "assets/images/menu-cakes.webp",
+            "hoverImage": "assets/images/menu-cakes-hover.webp",
+            "alt": "White cake with chocolate drip",
+            "hoverAlt": "Chocolate frosted cake on a glass stand"
+          },
+          {
+            "id": "pastries",
+            "title": "Pastries",
+            "image": "assets/images/menu-pastries.webp",
+            "hoverImage": "assets/images/menu-pastries-hover.webp",
+            "alt": "Trays of swirled pastries",
+            "hoverAlt": "Berry topped danish pastries"
+          },
+          {
+            "id": "cookies",
+            "title": "Cookies",
+            "image": "assets/images/menu-cookies.webp",
+            "hoverImage": "assets/images/menu-cookies-hover.webp",
+            "alt": "Chocolate cookies on a wire rack",
+            "hoverAlt": "Freshly baked chocolate chip cookies"
+          }
+        ]
+      }
+    },
+    "Contact": {
+      "CrumbelleContact1": {
+        "sectionId": "contact",
+        "eyebrow": "ORDERS & ENQUIRIES",
+        "title": "CONTACT",
+        "image": "assets/images/bakery-counter.webp",
+        "imageAlt": "Crumbelle Bake House shop counter",
+        "form": {
+          "nameLabel": "Name",
+          "namePlaceholder": "Name",
+          "emailLabel": "Email",
+          "emailPlaceholder": "Email",
+          "messageLabel": "Message",
+          "messagePlaceholder": "Message",
+          "submitLabel": "SEND",
+          "successBadge": "Message Received",
+          "successGreetingPrefix": "Thank you,",
+          "successTextBefore": "Our Crumbelle bakery team will respond to",
+          "successTextAfter": "shortly.",
+          "resetLabel": "Send Another"
+        }
+      }
+    },
+    "Footer": {
+      "CrumbelleFooter1": {
+        "logo": "assets/images/crumbelle-logo.svg",
+        "logoAlt": "Crumbelle Bake House",
+        "homeHref": "#home",
+        "homeAriaLabel": "Crumbelle Bake House Home",
+        "description": "Slow-fermented breads, buttery pastries and custom celebration cakes, baked fresh every morning in our neighbourhood kitchen since 1998.",
+        "socialAriaPrefix": "Crumbelle",
+        "socialLinks": [
+          {
+            "id": "instagram",
+            "label": "Instagram",
+            "href": "https://instagram.com",
+            "icon": "instagram"
+          },
+          {
+            "id": "facebook",
+            "label": "Facebook",
+            "href": "https://facebook.com",
+            "icon": "facebook"
+          },
+          {
+            "id": "youtube",
+            "label": "YouTube",
+            "href": "https://youtube.com",
+            "icon": "youtube"
+          },
+          {
+            "id": "twitter",
+            "label": "Twitter",
+            "href": "https://x.com",
+            "icon": "twitter"
+          }
+        ],
+        "exploreTitle": "Explore",
+        "exploreLinks": [
+          {
+            "id": "footer-home",
+            "label": "Home",
+            "href": "#home"
+          },
+          {
+            "id": "footer-about",
+            "label": "About Us",
+            "href": "#about"
+          },
+          {
+            "id": "footer-fresh-bakes",
+            "label": "Fresh Bakes",
+            "href": "#fresh-bakes"
+          },
+          {
+            "id": "footer-specialties",
+            "label": "Specialties",
+            "href": "#specialties"
+          }
+        ],
+        "bakeryTitle": "Bakery",
+        "bakeryLinks": [
+          {
+            "id": "footer-collections",
+            "label": "Collections",
+            "href": "#collections"
+          },
+          {
+            "id": "footer-celebration",
+            "label": "Celebration",
+            "href": "#celebration"
+          },
+          {
+            "id": "footer-menu",
+            "label": "Our Menu",
+            "href": "#menu"
+          },
+          {
+            "id": "footer-contact",
+            "label": "Contact Us",
+            "href": "#contact"
+          }
+        ],
+        "visitTitle": "Visit Our Bakery",
+        "copyrightPrefix": "Copyright ©",
+        "copyrightCompany": "Crumbelle Bake House. All Rights Reserved.",
+        "designedByPrefix": "Designed by",
+        "designedByName": "Lestow",
+        "designedByHref": "https://lestow.com",
+        "logoImage": "assets/images/crumbelle-logo.svg",
+        "image": "assets/images/crumbelle-logo.svg",
+        "brand": {
+          "phone": "+10000000000",
+          "email": "info@xyz.com",
+          "emailHref": "mailto:info@xyz.com",
+          "fullAddress": "725 Fifth Avenue, Suite 1400, New York, NY 10022, USA"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "key": "CrumbelleFooter1",
+  "sectionType": "Footer",
+  "folder": "footer",
+  "name": "CrumbelleFooter1",
+  "editorFields": [
+    "logo",
+    "logoAlt",
+    "homeHref",
+    "homeAriaLabel",
+    "description",
+    "socialAriaPrefix",
+    "socialLinks",
+    "exploreTitle",
+    "exploreLinks",
+    "bakeryTitle",
+    "bakeryLinks",
+    "visitTitle",
+    "copyrightPrefix",
+    "copyrightCompany",
+    "logoImage",
+    "image",
+    "brand"
+  ],
+  "defaultContent": {
+    "logo": "assets/images/crumbelle-logo.svg",
+    "logoAlt": "Crumbelle Bake House",
+    "homeHref": "#home",
+    "homeAriaLabel": "Crumbelle Bake House Home",
+    "description": "Slow-fermented breads, buttery pastries and custom celebration cakes, baked fresh every morning in our neighbourhood kitchen since 1998.",
+    "socialAriaPrefix": "Crumbelle",
+    "socialLinks": [
+      {
+        "id": "instagram",
+        "label": "Instagram",
+        "href": "https://instagram.com",
+        "icon": "instagram"
+      },
+      {
+        "id": "facebook",
+        "label": "Facebook",
+        "href": "https://facebook.com",
+        "icon": "facebook"
+      },
+      {
+        "id": "youtube",
+        "label": "YouTube",
+        "href": "https://youtube.com",
+        "icon": "youtube"
+      },
+      {
+        "id": "twitter",
+        "label": "Twitter",
+        "href": "https://x.com",
+        "icon": "twitter"
+      }
+    ],
+    "exploreTitle": "Explore",
+    "exploreLinks": [
+      {
+        "id": "footer-home",
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "id": "footer-about",
+        "label": "About Us",
+        "href": "#about"
+      },
+      {
+        "id": "footer-fresh-bakes",
+        "label": "Fresh Bakes",
+        "href": "#fresh-bakes"
+      },
+      {
+        "id": "footer-specialties",
+        "label": "Specialties",
+        "href": "#specialties"
+      }
+    ],
+    "bakeryTitle": "Bakery",
+    "bakeryLinks": [
+      {
+        "id": "footer-collections",
+        "label": "Collections",
+        "href": "#collections"
+      },
+      {
+        "id": "footer-celebration",
+        "label": "Celebration",
+        "href": "#celebration"
+      },
+      {
+        "id": "footer-menu",
+        "label": "Our Menu",
+        "href": "#menu"
+      },
+      {
+        "id": "footer-contact",
+        "label": "Contact Us",
+        "href": "#contact"
+      }
+    ],
+    "visitTitle": "Visit Our Bakery",
+    "copyrightPrefix": "Copyright ©",
+    "copyrightCompany": "Crumbelle Bake House. All Rights Reserved.",
+    "designedByPrefix": "Designed by",
+    "designedByName": "Lestow",
+    "designedByHref": "https://lestow.com",
+    "logoImage": "assets/images/crumbelle-logo.svg",
+    "image": "assets/images/crumbelle-logo.svg",
+    "brand": {
+      "phone": "+10000000000",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "fullAddress": "725 Fifth Avenue, Suite 1400, New York, NY 10022, USA"
+    }
+  }
+}

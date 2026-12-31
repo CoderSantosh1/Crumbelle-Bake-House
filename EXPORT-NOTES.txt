@@ -1,0 +1,7 @@
+Crumbelle Bake House - Lestow theme upload pack
+Theme key: crumbelle-bakery-20261231120000
+
+Pack = assets/, components/, lib/, content.json, theme.json, EXPORT-NOTES.txt
+ZIP exactly these and upload at /admin/theme-upload
+
+Photos: unsplash.com (Unsplash License). Hero video: mixkit.co #29330 (Mixkit License).

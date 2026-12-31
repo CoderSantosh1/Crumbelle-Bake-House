@@ -1,0 +1,33 @@
+{
+  "key": "CrumbelleSpecialties1",
+  "sectionType": "Specialties",
+  "folder": "specialties",
+  "name": "CrumbelleSpecialties1",
+  "editorFields": [
+    "sectionId",
+    "cards"
+  ],
+  "defaultContent": {
+    "sectionId": "specialties",
+    "cards": [
+      {
+        "id": "bread",
+        "eyebrow": "01 / HERITAGE",
+        "title": "SOURDOUGH",
+        "image": "assets/images/special-sourdough.webp",
+        "alt": "Sliced sourdough loaf showing an open crumb",
+        "ctaLabel": "Contact Us",
+        "ctaHref": "#contact"
+      },
+      {
+        "id": "chocolate",
+        "eyebrow": "02 / INDULGENCE",
+        "title": "CHOCOLATE",
+        "image": "assets/images/special-chocolate.webp",
+        "alt": "Chocolate glaze poured over a rich cake",
+        "ctaLabel": "Contact Us",
+        "ctaHref": "#contact"
+      }
+    ]
+  }
+}

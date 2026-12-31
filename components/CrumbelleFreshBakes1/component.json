@@ -1,0 +1,84 @@
+{
+  "key": "CrumbelleFreshBakes1",
+  "sectionType": "FreshBakes",
+  "folder": "fresh-bakes",
+  "name": "CrumbelleFreshBakes1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "autoPlayMs",
+    "controls",
+    "hoverAltSuffix",
+    "items"
+  ],
+  "defaultContent": {
+    "sectionId": "fresh-bakes",
+    "eyebrow": "STRAIGHT FROM THE OVEN",
+    "title": "FRESH BAKES",
+    "autoPlayMs": 2800,
+    "controls": {
+      "prevAriaLabel": "Previous bake",
+      "nextAriaLabel": "Next bake"
+    },
+    "hoverAltSuffix": "close up",
+    "items": [
+      {
+        "id": "country-sourdough",
+        "name": "Country Sourdough",
+        "subtitle": "48-Hour Slow Fermented Loaf",
+        "tag": "Artisan Bread",
+        "image": "assets/images/sourdough.webp",
+        "hoverImage": "assets/images/sourdough-hover.webp"
+      },
+      {
+        "id": "butter-croissant",
+        "name": "Butter Croissant",
+        "subtitle": "Flaky Layers Folded With Pure Butter",
+        "tag": "Viennoiserie",
+        "image": "assets/images/croissant.webp",
+        "hoverImage": "assets/images/croissant-hover.webp"
+      },
+      {
+        "id": "cinnamon-roll",
+        "name": "Cinnamon Swirl Roll",
+        "subtitle": "Soft Dough With Vanilla Glaze",
+        "tag": "Sweet Buns",
+        "image": "assets/images/cinnamon-roll.webp",
+        "hoverImage": "assets/images/cinnamon-roll-hover.webp"
+      },
+      {
+        "id": "chocolate-truffle-cake",
+        "name": "Chocolate Truffle Cake",
+        "subtitle": "Dark Cocoa Sponge & Silky Ganache",
+        "tag": "Cakes",
+        "image": "assets/images/chocolate-cake.webp",
+        "hoverImage": "assets/images/chocolate-cake-hover.webp"
+      },
+      {
+        "id": "red-velvet-cupcake",
+        "name": "Red Velvet Cupcake",
+        "subtitle": "Cream Cheese Frosted Favourite",
+        "tag": "Cupcakes",
+        "image": "assets/images/cupcake.webp",
+        "hoverImage": "assets/images/cupcake-hover.webp"
+      },
+      {
+        "id": "berry-cream-tart",
+        "name": "Berry Cream Tart",
+        "subtitle": "Crisp Shell, Custard & Fresh Berries",
+        "tag": "Tarts",
+        "image": "assets/images/berry-tart.webp",
+        "hoverImage": "assets/images/berry-tart-hover.webp"
+      },
+      {
+        "id": "choco-chip-cookie",
+        "name": "Choco Chip Cookie",
+        "subtitle": "Crisp Edges With A Chewy Centre",
+        "tag": "Cookies",
+        "image": "assets/images/cookie.webp",
+        "hoverImage": "assets/images/cookie-hover.webp"
+      }
+    ]
+  }
+}

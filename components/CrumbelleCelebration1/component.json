@@ -1,0 +1,27 @@
+{
+  "key": "CrumbelleCelebration1",
+  "sectionType": "Celebration",
+  "folder": "celebration",
+  "name": "CrumbelleCelebration1",
+  "editorFields": [
+    "sectionId",
+    "title",
+    "tagline",
+    "zoomScale",
+    "image",
+    "imageAlt",
+    "cta"
+  ],
+  "defaultContent": {
+    "sectionId": "celebration",
+    "title": "CELEBRATION",
+    "tagline": "Custom Cakes For Every Occasion",
+    "zoomScale": 2.4,
+    "image": "assets/images/celebration-cake.webp",
+    "imageAlt": "Three tier celebration cake decorated with fresh flowers",
+    "cta": {
+      "label": "ORDER A CAKE",
+      "href": "#contact"
+    }
+  }
+}

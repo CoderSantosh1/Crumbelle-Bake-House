@@ -1,0 +1,66 @@
+{
+  "key": "CrumbelleAbout1",
+  "sectionType": "About",
+  "folder": "about",
+  "name": "CrumbelleAbout1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "titleLine1",
+    "titleLine2",
+    "tagline",
+    "description",
+    "stats",
+    "cta",
+    "images"
+  ],
+  "defaultContent": {
+    "sectionId": "about",
+    "eyebrow": "ABOUT US",
+    "titleLine1": "BAKED WITH",
+    "titleLine2": "PASSION",
+    "tagline": "Slow-fermented breads and buttery pastries since 1998.",
+    "description": "Every Crumbelle bake is mixed, proofed and shaped by hand in our own kitchen, pairing time-honoured recipes with fine flour, real butter and patient fermentation for flavour you can taste in every bite.",
+    "stats": [
+      {
+        "id": "baking-years",
+        "target": 25,
+        "suffix": "+",
+        "line1": "Years of",
+        "line2": "Baking"
+      },
+      {
+        "id": "fresh-daily",
+        "target": 100,
+        "suffix": "%",
+        "line1": "Baked",
+        "line2": "Fresh"
+      },
+      {
+        "id": "recipes",
+        "target": 150,
+        "suffix": "+",
+        "line1": "House",
+        "line2": "Recipes"
+      }
+    ],
+    "cta": {
+      "label": "CONTACT US",
+      "href": "#contact"
+    },
+    "images": {
+      "knead": {
+        "key": "assets/images/bakery-knead.webp",
+        "alt": "Baker kneading fresh dough on a floured table"
+      },
+      "decorate": {
+        "key": "assets/images/bakery-decorate.webp",
+        "alt": "Pastry chef piping cream by hand"
+      },
+      "loaf": {
+        "key": "assets/images/bakery-loaf.webp",
+        "alt": "Golden crusted sourdough loaf fresh from the oven"
+      }
+    }
+  }
+}

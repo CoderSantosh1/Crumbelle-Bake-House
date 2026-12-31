@@ -1,0 +1,35 @@
+{
+  "key": "CrumbelleContact1",
+  "sectionType": "Contact",
+  "folder": "contact",
+  "name": "CrumbelleContact1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "image",
+    "imageAlt",
+    "form"
+  ],
+  "defaultContent": {
+    "sectionId": "contact",
+    "eyebrow": "ORDERS & ENQUIRIES",
+    "title": "CONTACT",
+    "image": "assets/images/bakery-counter.webp",
+    "imageAlt": "Crumbelle Bake House shop counter",
+    "form": {
+      "nameLabel": "Name",
+      "namePlaceholder": "Name",
+      "emailLabel": "Email",
+      "emailPlaceholder": "Email",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Message",
+      "submitLabel": "SEND",
+      "successBadge": "Message Received",
+      "successGreetingPrefix": "Thank you,",
+      "successTextBefore": "Our Crumbelle bakery team will respond to",
+      "successTextAfter": "shortly.",
+      "resetLabel": "Send Another"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "key": "CrumbelleCollections1",
+  "sectionType": "Collections",
+  "folder": "collections",
+  "name": "CrumbelleCollections1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "items"
+  ],
+  "defaultContent": {
+    "sectionId": "collections",
+    "eyebrow": "SIGNATURE SELECTIONS",
+    "title": "COLLECTIONS",
+    "items": [
+      {
+        "id": "hearth-breads",
+        "title": "HEARTH BREADS",
+        "image": "assets/images/collection-breads.webp",
+        "alt": "Shelves of freshly baked hearth breads"
+      },
+      {
+        "id": "viennoiserie",
+        "title": "VIENNOISERIE",
+        "image": "assets/images/collection-viennoiserie.webp",
+        "alt": "Pile of golden butter croissants"
+      },
+      {
+        "id": "sweet-boxes",
+        "title": "SWEET BOXES",
+        "image": "assets/images/collection-sweets.webp",
+        "alt": "Assorted pastel French macarons"
+      }
+    ]
+  }
+}
